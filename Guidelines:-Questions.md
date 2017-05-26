@@ -10,8 +10,8 @@ Before posting your question, please make sure you have:
 ### Quick guide
 
 In a nutshell, the steps to follow are the following:
-1. Only **one question** per issue
-2. The title is short and descriptive
+1. Only **one question per issue**
+2. The **title is short and descriptive**
     1. Starts with *Q:*
     2. Encapsulates the question in 3 to 5 words
     3. Has the acronym of the related test (if any)
@@ -24,6 +24,6 @@ In a nutshell, the steps to follow are the following:
     5. Please check your spelling.
     6. Please use standard English grammar.
 4. The issue is labeled properly
-    1. Always add the label question
+    1. Always **add the ```Question``` label**
     2. Add the label of the related test(s), or *General Rules* for questions affecting all the rulebook.
 5. Close the issue once your question has been solved.
