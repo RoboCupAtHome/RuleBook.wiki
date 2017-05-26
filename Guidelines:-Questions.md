@@ -12,18 +12,18 @@ Before posting your question, please make sure you have:
 In a nutshell, the steps to follow are the following:
 1. Only **one question** per issue
 2. The title is short and descriptive
-  - Starts with *Q:*
-  - Encapsulates the question in 3 to 5 words
-  - Has the acronym of the related test (if any)
-  - Avoids obvious words like: *question, about, doubt, wrong, example*, etc.
+    1. Starts with *Q:*
+    2. Encapsulates the question in 3 to 5 words
+    3. Has the acronym of the related test (if any)
+    4. Avoids obvious words like: *question, about, doubt, wrong, example*, etc.
 3. The body of the issue is concise but explicative
-  - The first paragraph summarizes the question.
-  - Following paragraphs detail your question and provide examples when necessary.
-  - When referring, the best is to include the reference (link) to branch/file/line-number; or at least to the section. Do not refer to date/build/page.
-  - It addresses only one question (derived questions are allowed).
-  - Please check your spelling.
-  - Please use standard English grammar.
+    1. The first paragraph summarizes the question.
+    2. Following paragraphs detail your question and provide examples when necessary.
+    3. When referring, the best is to include the reference (link) to branch/file/line-number; or at least to the section. Do not refer to date/build/page.
+    4. It addresses only one question (derived questions are allowed).
+    5. Please check your spelling.
+    6. Please use standard English grammar.
 4. The issue is labeled properly
-  - Always add the label question
-  - Add the label of the related test(s), or *General Rules* for questions affecting all the rulebook.
+    1. Always add the label question
+    2. Add the label of the related test(s), or *General Rules* for questions affecting all the rulebook.
 5. Close the issue once your question has been solved.
