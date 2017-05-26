@@ -5,11 +5,11 @@ Questions can be asked by posting issues. Before posting your question, please m
 
 
 #### The rulebook is not clear...
-Help us to clarify the rules by adding an issue or contributing with a pull request. But before doing so, please read the Issue Publication Guidelines (https://github.com/RoboCupAtHome/RuleBook/wiki/Guidelines:-Issues) and the Contribution Guidelines (https://github.com/RoboCupAtHome/RuleBook/wiki/Guidelines:-Contributing).
+Help us to clarify the rules by adding an issue or contributing with a pull request. But before doing so, please read the [Issue Publication Guidelines](https://github.com/RoboCupAtHome/RuleBook/wiki/Guidelines:-Issues) and the [Contribution Guidelines](https://github.com/RoboCupAtHome/RuleBook/wiki/Guidelines:-Contributing).
 
 
 #### I have found a typo/misspelling...
-Help us to fix the rulebook by adding an issue or contributing with a pull request. Make sure you have read the Issue Publication Guidelines (https://github.com/RoboCupAtHome/RuleBook/wiki/Guidelines:-Issues) and the Contribution Guidelines (https://github.com/RoboCupAtHome/RuleBook/wiki/Guidelines:-Contributing) before doing so.
+Help us to fix the rulebook by adding an issue or contributing with a pull request. Make sure you have read the [Issue Publication Guidelines](https://github.com/RoboCupAtHome/RuleBook/wiki/Guidelines:-Issues) and the [Contribution Guidelines](https://github.com/RoboCupAtHome/RuleBook/wiki/Guidelines:-Contributing) before doing so.
 
 
 #### Can I contribute with the Rulebook?
