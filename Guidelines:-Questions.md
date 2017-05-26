@@ -2,7 +2,7 @@ This document describes the guidelines for asking questions by means of issues i
 
 ### Before posting your questions
 Before posting your question, please make sure you have:
-1. Searched the [issues](https://github.com/RoboCupAtHome/RuleBook/issues?q=is%3Aissue%20Q%3A) for related questions.
+1. Searched within existing [issues](https://github.com/RoboCupAtHome/RuleBook/issues?q=is%3Aissue+label%3AQuestion) for related questions.
 2. Searched for your question in the [F.A.Q.](https://github.com/RoboCupAtHome/RuleBook/wiki/FAQ:-Frequently-Asked-Questions)
 3. Read the guideline explained in this document.
 
