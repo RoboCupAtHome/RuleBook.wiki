@@ -15,14 +15,14 @@ Help us to fix the rulebook by adding an issue or contributing with a pull reque
 #### Can I contribute with the Rulebook?
 Yes! Contributions are always welcome in many ways, not only by writing the rulebook itself, but also by documenting, adding examples of the rules, and concealing information about the league.
 
-Information about how to contribute can be found in **[Contribution Guidelines](https://github.com/RoboCupAtHome/RuleBook/wiki/Guidelines:-Contributing).
+Information about how to contribute can be found in **[Contribution Guidelines](https://github.com/RoboCupAtHome/RuleBook/wiki/Guidelines:-Contributing)**.
 
 
 #### Q: When will be released the final version of the Rulebook 2017?
 **A:** The TC is working hard to release it the 1st of June.
 
 
-
+##
 ## Organization during the Competition
 
 #### Q: Can a person be Team Leader of two teams in different leagues?
