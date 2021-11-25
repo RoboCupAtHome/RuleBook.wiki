@@ -31,6 +31,7 @@ Rulebook discussion:
 
 ## TODOs
 
+The following are tasks for the next two weeks:
 1. Look at papers and surveys to identify the goals for upcoming RoboCup, i.e. so that the tasks have a clear relation to open problems in the community
 2. Create a survey for the community to find out what we should focus on - consider the balance of representation in different fields
 
