@@ -37,4 +37,4 @@ The following are tasks for the next two weeks:
 
 ## Next Meeeting
 
-Friday, November 26th at 17:00 CET
+Friday, November 26th at 17:00 CET (please email the TC for the Zoom meeting link)
