@@ -13,8 +13,16 @@
 ## Notes
 
 
+
 ## TODOs
 
+For next week, each one of us looks at some of the tasks from the current rulebook:
+* Kasia: Receptionist
+* Fagner: Tidy up
+* Alex: Storing groceries
+* Matteo: Carry my luggage
+
+Everyone looks at all second-stage tasks. We don't have to take a look at GPSR because it's already well-defined and challenging enough.
 
 ## Next Meeeting
 
