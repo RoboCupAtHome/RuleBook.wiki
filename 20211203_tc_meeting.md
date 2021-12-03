@@ -12,21 +12,20 @@
 
 ## Notes
 
-1. 
+1\. Alex suggests that we should perhaps consider reducing the number of tasks for next year (per round, one Housekeeper and one Party Host task) so that teams can focus their efforts better. However, everyone agrees that the fact that there are multiple tasks allows teams to showcase their strengths in different areas, so it would instead be better to focus on improving the current tasks. For next year, we are thus very likely going to keep the current tasks, but we will aim to introduce extra scores for challenging aspects (such as natural interaction with people, recovery from failures and/or explaining why a failure has happened). We will particularly wait for the answers to the survey so that we can consider those in the task definitions.
 
-2. 
-
-3. There was no time to discuss this during the meeting.
-
-## TODOs
-
-For next week, each one of us looks at some of the tasks from the current rulebook:
+For next week, everyone should look into tasks in the [current rulebook](https://robocupathome.github.io/RuleBook/rulebook/master.pdf), in particular:
 * Kasia: Receptionist
 * Fagner: Tidy up
 * Alex: Storing groceries
 * Matteo: Carry my luggage
 
-Everyone looks at all second-stage tasks. We don't have to take a look at GPSR because it's already well-defined and challenging enough.
+Everyone looks at all second-stage tasks, mostly because a second-stage task will be considered for the planned RoboCup Stay@Home competition next year. We don't have to take a look at GPSR because it's already well-defined and challenging enough.
+
+2\. The survey is alright in the current format; we can send it over later today/tomorrow (after Matteo looks at a draft message we have prepared).
+
+3\. There was no time to discuss this during the meeting.
 
 ## Next Meeeting
 
+Friday, December 10th at 17:00 CET (please email the TC for the Zoom meeting link)
