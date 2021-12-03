@@ -14,7 +14,7 @@
 
 1\. Alex suggests that we should perhaps consider reducing the number of tasks for next year (per round, one Housekeeper and one Party Host task) so that teams can focus their efforts better. However, everyone agrees that the fact that there are multiple tasks allows teams to showcase their strengths in different areas, so it would instead be better to focus on improving the current tasks. For next year, we are thus very likely going to keep the current task set, but we will aim to introduce extra scores for challenging aspects (such as natural interaction with people, recovery from failures and/or explaining why a failure has happened). We will particularly wait for the answers to the survey so that we can consider those in the task definitions.
 
-For next week, everyone should look into tasks in the [current rulebook](https://robocupathome.github.io/RuleBook/rulebook/master.pdf), in particular:
+For next week, everyone should look into tasks from the [current rulebook](https://robocupathome.github.io/RuleBook/rulebook/master.pdf), in particular:
 * Kasia: Receptionist
 * Fagner: Tidy up
 * Alex: Storing groceries
