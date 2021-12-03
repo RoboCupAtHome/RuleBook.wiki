@@ -1,8 +1,8 @@
 ## Meeting Info
 
 * **Time and location**:  17:00-18:00 CET over Zoom
-* **Attendees**: 
-* **Note taker**: 
+* **Attendees**: Alex Mitrevski, Katarzyna Pasternak, Fagner Pimentel
+* **Note taker**: Alex
 
 ## Agenda
 
