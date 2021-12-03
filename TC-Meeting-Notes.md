@@ -1,6 +1,6 @@
 # TC Meeting Notes
 
-This page contains notes of the RoboCup@Home TC meetings.
+This page contains notes of the RoboCup@Home Technical Committee (TC) meetings.
 
 ## 2021
 
