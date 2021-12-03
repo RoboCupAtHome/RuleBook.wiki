@@ -12,7 +12,11 @@
 
 ## Notes
 
+1. 
 
+2. 
+
+3. There was no time to discuss this during the meeting.
 
 ## TODOs
 
