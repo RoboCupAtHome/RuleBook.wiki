@@ -20,7 +20,7 @@ For next week, everyone should look into tasks from the [current rulebook](https
 * Alex: Storing groceries
 * Matteo: Carry my luggage
 
-Everyone looks at all second-stage tasks, mostly because a second-stage task will be considered for the planned RoboCup Stay@Home competition next year. We don't have to take a look at GPSR because it's already well-defined and challenging enough.
+Everyone looks at all second-stage tasks, particularly because a second-stage task will be considered for the planned RoboCup Stay@Home competition next year. We don't have to take a look at GPSR because it's already well-defined and challenging enough.
 
 2\. The survey is alright in the current format; we can send it over later today/tomorrow (after Matteo looks at a draft message we have prepared).
 
