@@ -22,6 +22,8 @@ For next week, everyone should look into tasks from the [current rulebook](https
 
 Everyone looks at all second-stage tasks, particularly because a second-stage task will be considered for the planned RoboCup Stay@Home competition next year. We don't have to take a look at GPSR because it's already well-defined and challenging enough.
 
+Kasia will additionally take a closer look at the simulation rule book in the next few weeks; she already has some notes about inconsistencies found during this year's competition.
+
 2\. The survey is alright in the current format; we can send it over later today/tomorrow (after Matteo looks at a draft message we have prepared).
 
 3\. There was no time to discuss this during the meeting.
