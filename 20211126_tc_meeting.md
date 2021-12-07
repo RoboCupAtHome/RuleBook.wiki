@@ -21,6 +21,7 @@ The following is a very short list of papers that might be useful for identifyin
     * Discusses some important challenges for service robots in general, in particular ethics, privacy, safety and security (similar to Zachiotis et al.)
 4. H. Li, S. Milani, V. Krishnamoorthy, M. Lewis, and K. Sycara (2019, January), "Perceptions of Domestic Robots' Normative Behavior Across Cultures," in *Proceedings of the 2019 AAAI/ACM Conference on AI, Ethics, and Society*, pp. 345-351, 2019.
     * Investigates the importance of a domestic robot's adaptation based on context and cultural norms
+5. S. Srivastava et al., "BEHAVIOR: Benchmark for Everyday Household Activities in Virtual, Interactive, and Ecological Environments," in *Conference on Robot Learning (CoRL)*, 2021.
 
 Katarzyna briefly presents a mind map of concepts relevant for human-robot interaction.
 
