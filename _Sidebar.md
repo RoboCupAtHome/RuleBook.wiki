@@ -6,4 +6,5 @@
   - [Workflow](https://github.com/RoboCupAtHome/RuleBook/wiki/Guidelines:-Workflow)
 - [FAQ](https://github.com/RoboCupAtHome/RuleBook/wiki/FAQ:-Frequently-Asked-Questions)
 - [TC Meeting Notes](https://github.com/RoboCupAtHome/RuleBook/wiki/TC-Meeting-Notes)
+- [Roadmap](https://github.com/RoboCupAtHome/RuleBook/wiki/Roadmap)
 - [Setting up your LaTeX distribution](https://github.com/RoboCupAtHome/RuleBook/wiki/Setting-up-your-LaTeX-distribution)
