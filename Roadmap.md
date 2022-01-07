@@ -30,15 +30,19 @@
 
 A useful domestic service robot needs to be equipped with a wide variety of functionalities and fulfill various usability criteria. This section makes an attempt at summarising such functionalities and criteria so that (a) our competition tasks can cover as many of those as possible and (b) the extent to which they are covered in the competition is proportional to their relevance for the community. For each functionality, we assign:
 * a qualitative `importance` score between 1 and 4 according to the following scale:
-    1. might be good to have, but not universally important
-    2. good to have, but only somewhat important
-    3. quite important, would significantly increase the robot's usefulness
-    4. essential functionality
+```
+1. might be good to have, but not universally important
+2. good to have, but only somewhat important
+3. quite important, would significantly increase the robot's usefulness
+4. essential functionality
+```
 * a qualitative `difficulty` score on a scale between 1 and 4 based on the current state of (a) research solutions for the problem and (b) software solutions - this score is thus supposed to be regularly updated according to advances in the state of the art:
-    1. generally solved research problem for which open-source software solutions are readily available
-    2. generally solved problem from a research perspective, but software solutions are lacking
-    3. various aspects of the problem have been addressed by the community, but various open challenges remain
-    4. a generally open research problem
+```
+1. generally solved research problem for which open-source software solutions are readily available
+2. generally solved problem from a research perspective, but software solutions are lacking
+3. various aspects of the problem have been addressed by the community, but various open challenges remain
+4. a generally open research problem
+```
 
 The score assignment is done jointly by the TC. The product of the importance and difficulty scores is used to calculate a competition `relevance` score, the idea being that the more important and difficult a functionality is, the more relevant it is to cover it in the competition.
 
