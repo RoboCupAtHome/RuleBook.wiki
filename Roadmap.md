@@ -2,17 +2,29 @@
 
 ### League Publications
 
+1. L. Contreras, Y. Matsusaka, T. Yamamoto, and H. Okada, "sDSPL - Towards a benchmark for general-purpose task evaluation in domestic service robots," TechRxiv. Preprint. https://doi.org/10.36227/techrxiv.16689493.v1
+1. M. Matamoros, V. Seib and D. Paulus, "Trends, Challenges and Adopted Strategies in RoboCup@Home," in *IEEE International Conference on Autonomous Robot Systems and Competitions (ICARSC)*, 2019, pp. 1-6.
+1. N. Massouh, L. Brigato, and L. Iocchi, "RoboCup@Home-Objects: Benchmarking Object Recognition for Home Robots," in *oboCup 2019: Robot World Cup XXIII*, pp. 397-407.
+1. M. Matamoros, V. Seib, R. Memmesheimer and D. Paulus, "RoboCup@Home: Summarizing achievements in over eleven years of competition," in *IEEE International Conference on Autonomous Robot Systems and Competitions (ICARSC)*, 2018, pp. 186-191.
+1. M. Matamoros, K. Harbusch, and D. Paulus "From Commands to Goal-Based Dialogs: A Roadmap to Achieve Natural Language Interaction in RoboCup@Home," in *RoboCup 2018: Robot World Cup XXII*, pp. 217-229.
+1. L. Iocchi, D. Holz, J. Ruiz-del-Solar, K. Sugiura and T. van der Zant, "RoboCup@Home: Analysis and results of evolving competitions for domestic and service robots," *Artificial Intelligence*, vol. 229, 2015, pp. 258-281.
+1. D. Holz, L. Iocchi, and T. van der Zant, "Benchmarking intelligent service robots through scientific competitions: The RoboCup@ Home approach," in *AAAI Spring Symposium Series*, 2013.
+1. T. Wisspeintner, T. van der Zant, L. Iocchi, and S. Schiffer, "RoboCup@ Home: Scientific competition and benchmarking for domestic service robots," *Interaction Studies*, vol. 10, no. 3, 2009, pp. 392-426.
+
 ### Related Articles and Survey Papers
 
 1. G. A. Zachiotis, G. Andrikopoulos, R. Gornez, K. Nakamura, and G. Nikolakopoulos, "A Survey on the Application Trends of Home Service Robotics," in *Proceedings of the IEEE International Conference on Robotics and Biomimetics (ROBIO)*, pp. 1999-2006, 2018.
     * Discusses different application areas for service robots. Lists some relevant challenges at the end (reliability, security, ethics, acceptability)
-2. M. Basiri, E. Piazza, M. Matteucci, and P. Lima, "Benchmarking Functionalities of Domestic Service Robots Through Scientific Competitions," *KI-Künstliche Intelligenz*, vol. 33, no. 4, pp. 357-367, 2019.
+1. M. Basiri, E. Piazza, M. Matteucci, and P. Lima, "Benchmarking Functionalities of Domestic Service Robots Through Scientific Competitions," *KI-Künstliche Intelligenz*, vol. 33, no. 4, pp. 357-367, 2019.
     * Presents the evaluation approach used in the European Robotics League, which is split between functionality benchmarks (controlled tests of individual functionalities, such as object detection) and task benchmarks (directly comparable to our @Home tasks)
-3. I. Lee, "Service Robots: A Systematic Literature Review", *Electronics*, vol. 10, no. 21, e2658, 2021.
+1. I. Lee, "Service Robots: A Systematic Literature Review", *Electronics*, vol. 10, no. 21, e2658, 2021.
     * Discusses some important challenges for service robots in general, in particular ethics, privacy, safety and security (similar to Zachiotis et al.)
-4. H. Li, S. Milani, V. Krishnamoorthy, M. Lewis, and K. Sycara, "Perceptions of Domestic Robots' Normative Behavior Across Cultures," in *Proceedings of the 2019 AAAI/ACM Conference on AI, Ethics, and Society*, pp. 345-351, Jan. 2019.
+1. H. Li, S. Milani, V. Krishnamoorthy, M. Lewis, and K. Sycara, "Perceptions of Domestic Robots' Normative Behavior Across Cultures," in *Proceedings of the 2019 AAAI/ACM Conference on AI, Ethics, and Society*, pp. 345-351, Jan. 2019.
     * Investigates the importance of a domestic robot's adaptation based on context and cultural norms
-5. S. Srivastava et al., "BEHAVIOR: Benchmark for Everyday Household Activities in Virtual, Interactive, and Ecological Environments," in *Conference on Robot Learning (CoRL)*, 2021.
+1. S. Srivastava et al., "BEHAVIOR: Benchmark for Everyday Household Activities in Virtual, Interactive, and Ecological Environments," in *Conference on Robot Learning (CoRL)*, 2021.
+1. T. S. Tadele, T. de Vries, and S. Stramigioli, "The Safety of Domestic Robotics: A Survey of Various Safety-Related Publications," *IEEE Robotics & Automation Magazine*, vol. 21, no. 3, 2014, pp. 134-142.
+1. I. Leite, C. Martinho, and A. Paiva, "Social Robots for Long-Term Interaction: A Survey," *International Journal of Social Robotics*, vol. 5, 2013, pp. 291-308.
+1. F. Amigoni, M. Luperto, and V. Schiaffonati, "Toward generalization of experimental results for autonomous robots," *Robotics and Autonomous Systems*, vol. 90, 2017, pp. 4-14.
 
 ## Domestic Robot Functionalities
 
