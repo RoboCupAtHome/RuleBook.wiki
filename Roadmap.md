@@ -32,7 +32,7 @@ The score assignment is done jointly by the TC. The product of the importance an
 
 The list of functionalities is compiled based on:
 * relevant publications about service robots in general and domestic robots in particular - both from the league and from the broader research community
-* answers to a survey that was sent to the robotics community at the end of 2021
+* answers to a survey that was sent to the robotics community at the end of 2021 (the survey results are given [here](https://github.com/RoboCupAtHome/RuleBook/wiki/2021_CommunitySurveyResults))
 * an [initial list of functionalities](https://docs.google.com/document/d/1-QNMROnmVhEll8ZL-iTbqeeAhRjrcUbbdLcupx_hC2U/edit) that was collected by members of the TC in the context of [this related issue](https://github.com/RoboCupAtHome/RuleBook/issues/675)
 
 <table>
