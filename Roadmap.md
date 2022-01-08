@@ -48,7 +48,7 @@ A useful domestic service robot needs to be equipped with a wide variety of func
 
 The score assignment is done jointly by the TC. The product of the importance and difficulty scores is used to calculate a competition `relevance` score, the idea being that the more important and difficult a functionality is, the more relevant it is to cover it in the competition.
 
-The list of functionalities and their scores are compiled based on:
+The list of functionalities and their scores is compiled based on:
 * relevant publications about service robots in general and domestic robots in particular - both from the league and from the broader research community
 * answers to a survey that was sent to the robotics community at the end of 2021 (the survey results are given [here](https://github.com/RoboCupAtHome/RuleBook/wiki/2021_CommunitySurveyResults))
 * an [initial list of functionalities](https://docs.google.com/document/d/1-QNMROnmVhEll8ZL-iTbqeeAhRjrcUbbdLcupx_hC2U/edit) that was collected by previous TC members in the context of [this related issue](https://github.com/RoboCupAtHome/RuleBook/issues/675)
