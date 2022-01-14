@@ -142,7 +142,6 @@ The options in the above diagram are:
 
 * Explainable AI. Nobody knows what is going on behind the robots' actions or why it's doing what it's doing
 * Dealing with unexpected situations
-* I have participated in flying robot competitions, not RoboCup@Home, and don't feel confident answering this question
 * Based on videos from previous challenges, the object layout seem to be simplistic. Having different level of complexity for objects and object heaps and more natural-looking layouts could be more interesting in the evaluation of object detection, object pose estimation and object manipulation
 * Human-Robot collaboration has not been exploited enough
 * Long-term autonomy
