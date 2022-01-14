@@ -1,17 +1,19 @@
 ## Meeting Info
 
 * **Time and location**:  17:00-18:00 CET over Zoom
-* **Attendees**: 
-* **Note taker**: 
+* **Attendees**: Matteo Leonetti, Mauricio Matamoros, Alex Mitrevski, Katarzyna Pasternak
+* **Note taker**: Alex Mitrevski
 
 ## Agenda
 
 1. Discussion of the outcomes of the survey to the robotics community members
-2. 
+2. Simulation league
 
 ## Notes
 
-1. 
+1. There were only 27 respondents to the survey.
+
+2. The competition hasn't yet been confirmed - a confirmation from Toyota is needed - but Mauricio is positive that it will happen. The same rulebook from 2021 will be used (the WRS rulebook).
 
 ## TODOs
 
