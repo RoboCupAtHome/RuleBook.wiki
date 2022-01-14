@@ -118,7 +118,6 @@ The options in the above diagram are:
 #### Do you have any concrete suggestions about research areas and tasks/benchmarking scenarios that should be included in the competition?
 
 * Ways to measure the robustness in real-world settings. The arena and tasks are still very much "controlled" experiments with people familiar with robotics.
-* I have participated in flying robot competitions, not RoboCup@Home, and don't feel confident answering this question.
 * Object detection, object pose estimation, grasp pose estimation are of particular interest for us, so creating tasks involving object-aware and task-driven manipulation (carrying a cup without dropping the content, etc.)
 * provide a well-defined human-robot joint action scenario as one competition track
 * We should focus on GPSR and EGPSR tasks that include specific skills (rather than different skill-based tasks)
