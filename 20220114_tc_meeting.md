@@ -17,7 +17,7 @@
 
 ## TODOs
 
-* Looking at the current rulebook as agreed on [December 12th, 2021](https://github.com/RoboCupAtHome/RuleBook/wiki/20211203_tc_meeting).
+* Looking at the current rulebook as agreed on [December 3rd, 2021](https://github.com/RoboCupAtHome/RuleBook/wiki/20211203_tc_meeting).
 
 ## Next Meeeting
 
