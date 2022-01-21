@@ -17,7 +17,7 @@ Edit: A call for participation for the simulation-based competition has been sen
 * Make sure the language is understandable (use appropriate technical language, no local idioms)
 * Ensure that the rules are clear and understandable
     * Whenever possible, shorter rules are better
-* Check that all of the general rules apply to the task-specific rules, i.e. that task-specific rules don't override the general rules
+* Check that all of the general rules are applied throughout the tasks, i.e. that task-specific rules don't override the general rules
 * Ensure that the evaluation among the tasks is consistent (e.g. picking an object from the same surface should be the same in different tasks)
 
 Concrete discussion about TC suggestions for the rules:
