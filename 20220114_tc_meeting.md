@@ -10,7 +10,7 @@
 
 2\. The competition hasn't yet been confirmed - a confirmation from Toyota is needed - but Mauricio is positive that it will happen. The same rulebook from 2021 will be used (the WRS rulebook).
 
-Edit: A call for participation for the simulation-based competition has been sent in the meantime (on 17.01.2022).
+Edit: A call for participation for the simulation-based competition has been sent in the meantime (on January 17th).
 
 3\. General TODOs for the rulebook:
 * Replace all instances of 2020 with 2022
