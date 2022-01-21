@@ -4,6 +4,8 @@ This page contains notes of the RoboCup@Home Technical Committee (TC) meetings.
 
 ## 2022
 
+#### [January 21th, 2022](20220121_tc_meeting)
+
 #### [January 14th, 2022](20220114_tc_meeting)
 
 ## 2021
