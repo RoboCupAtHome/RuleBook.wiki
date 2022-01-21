@@ -31,6 +31,7 @@ Concrete discussion about TC suggestions for the rules:
 ## TODOs
 
 * Looking at the current rulebook as agreed on [December 3rd, 2021](https://github.com/RoboCupAtHome/RuleBook/wiki/20211203_tc_meeting).
+* Alex will start filling out the table in the [Roadmap](https://github.com/RoboCupAtHome/RuleBook/wiki/Roadmap); the contents can then be discussed in one of the next meetings
 
 ## Next Meeeting
 
