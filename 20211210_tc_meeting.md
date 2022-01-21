@@ -11,9 +11,11 @@
 
 ## Notes
 
-1. Justin briefly explains the difference between the committees (EC, TC, OC, trustees).
+1\. Justin briefly explains the difference between the committees (EC, TC, OC, trustees).
 
 There is then a general discussion about the roadmap and the rulebook (related to the discussion on [November 19th](https://github.com/RoboCupAtHome/RuleBook/wiki/20211119_tc_meeting)).
+
+2\. Not discussed during the meeting; will be done after the break.
 
 ## TODOs
 
