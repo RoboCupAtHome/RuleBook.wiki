@@ -26,7 +26,7 @@ Concrete discussion about TC suggestions for the rules:
 * Can time bonuses be added for tasks if teams demonstrate error recovery behaviours, so that teams are encouraged to work more on reliability aspects?
     * No because that would mess up the schedule. This is also difficult for tasks which are anyway long, such as EE-GPSR.
 * Can extra points be given for robots facing an operator?
-    * Might be nice for an HSR, but perhaps it will not be possible for OPL and SSPL, as the robots might not be physically able to do it. This might also be unfair because different platforms have different capabilities. This might make more sense in the context of concrete tasks (e.g. receptionist).
+    * Might be nice for DSPL, but perhaps it will not be possible for OPL and SSPL, as the robots might not be physically able to do it. This might also be unfair because different platforms have different capabilities. This might make more sense in the context of concrete tasks (e.g. receptionist).
 
 ## TODOs
 
