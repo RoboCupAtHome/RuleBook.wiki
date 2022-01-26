@@ -24,7 +24,8 @@
     * Discusses different application areas for service robots. Lists some relevant challenges at the end (reliability, security, ethics, acceptability)
 1. F. Amigoni, M. Luperto, and V. Schiaffonati, "Toward generalization of experimental results for autonomous robots," *Robotics and Autonomous Systems*, vol. 90, 2017, pp. 4-14. [[url]](https://www.sciencedirect.com/science/article/abs/pii/S0921889016305000)
 1. T. S. Tadele, T. de Vries, and S. Stramigioli, "The Safety of Domestic Robotics: A Survey of Various Safety-Related Publications," *IEEE Robotics & Automation Magazine*, vol. 21, no. 3, 2014, pp. 134-142. [[url]](https://ieeexplore.ieee.org/document/6880806)
-1. I. Leite, C. Martinho, and A. Paiva, "Social Robots for Long-Term Interaction: A Survey," *International Journal of Social Robotics*, vol. 5, 2013, pp. 291-308. [[url]](https://link.springer.com/article/10.1007/s12369-013-0178-y)
+1. I. Leite, C. Martinho, and A. Paiva, "Social Robots for Long-Term Interaction: A Survey", *International Journal of Social Robotics*, vol. 5, 2013, pp. 291-308. [[url]](https://link.springer.com/article/10.1007/s12369-013-0178-y)
+1. M. J. Islam, J. Hong and J. Sattar, "Person Following by Autonomous Robots: A Categorical Overview", *International Journal of Robotics Research*, vol. 38, issue 14, 2019. [[url]](https://journals.sagepub.com/doi/10.1177/0278364919881683)
 
 ## Domestic Robot Functionalities
 
