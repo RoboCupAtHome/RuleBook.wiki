@@ -1,3 +1,9 @@
+## Meeting Info
+
+* **Time and location**:  17:00-18:00 CET over Zoom
+* **Attendees**: Mauricio Matamoros, Matteo Leonetti, Alex Mitrevski, Katarzyna Pasternak 
+* **Note taker**: Alex Mitrevski
+
 ## Agenda
 
 1. Discussion of the outcomes of the survey to the robotics community members
