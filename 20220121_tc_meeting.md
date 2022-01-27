@@ -6,8 +6,8 @@
 
 ## Agenda
 
-1. Discussion of the tasks from the current rulebook (both stages I and II)
-2. Manipulation challenge (email from Luca Iocchi from January 19th)
+1. Manipulation challenge (email from Luca Iocchi from January 19th)
+2. Discussion of TC comments on the general rules
 
 ## Notes
 
