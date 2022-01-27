@@ -1,7 +1,7 @@
 ## Meeting Info
 
 * **Time and location**:  17:00-18:00 CET over Zoom
-* **Attendees**: 
+* **Attendees**: Alex Mitrevski, Matteo Leonetti, Alex Mitrevski, Fagner Pimentel
 * **Note taker**: Alex Mitrevski
 
 ## Agenda
